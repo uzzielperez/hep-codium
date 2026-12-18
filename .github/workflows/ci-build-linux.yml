@@ -11,8 +11,7 @@ on:
         description: Checkout PR
   push:
     branches:
-      - master
-      - insider
+      - hep
     paths-ignore:
       - "**/*.md"
   pull_request:
